@@ -1,0 +1,6 @@
+{
+  "name": "AURA AI",
+  "description": "AURA AI — Multi-model AI Super Application for chat, model comparison, image & video studios, AI slides, website builder, experts, projects, and library.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
